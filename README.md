@@ -37,7 +37,7 @@ Total: **34,518** lines of code across **117** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,271 · **Forks**: 203 · **Open issues**: 190 · **Contributors**: 39
+- **Stars**: 8,271 · **Forks**: 202 · **Open issues**: 190 · **Contributors**: 39
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **34,518** lines of code across **117** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 3 | 9 | 0 | 5 | 6 |
-| last60d | 2026-09-29 | 7 | 49 | 9 | 17 | 20 | 159 |
-| 90d | 2026-08-30 | 7 | 52 | 9 | 20 | 22 | 168 |
-| last180d | 2026-06-01 | 8 | 54 | 9 | 28 | 23 | 173 |
-| 360d | 2025-12-03 | 14 | 208 | 9 | 152 | 38 | 544 |
-| last720d | 2024-12-08 | 14 | 208 | 9 | 152 | 38 | 562 |
+| 30d | 2026-10-30 | 0 | 2 | 9 | 0 | 4 | 0 |
+| last60d | 2026-09-30 | 7 | 43 | 9 | 14 | 17 | 0 |
+| 90d | 2026-08-31 | 7 | 52 | 9 | 20 | 21 | 0 |
+| last180d | 2026-06-02 | 8 | 54 | 9 | 28 | 23 | 0 |
+| 360d | 2025-12-04 | 14 | 208 | 9 | 152 | 38 | 0 |
+| last720d | 2024-12-09 | 14 | 208 | 9 | 152 | 38 | 562 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for zerobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:12:06Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:11:32Z._
