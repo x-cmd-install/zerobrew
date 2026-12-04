@@ -14,11 +14,11 @@ x install zerobrew
 
 ## Code insight
 
-Total: **34,885** lines of code across **117** files in the top 5 languages.
+Total: **35,590** lines of code across **119** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 30,963 | 481 | 3,806 | 101 |
+| Rust | 31,668 | 504 | 3,862 | 103 |
 | Yaml | 1,455 | 0 | 445 | 1 |
 | Sh | 796 | 64 | 136 | 5 |
 | Css | 632 | 1 | 101 | 9 |
@@ -32,27 +32,27 @@ Total: **34,885** lines of code across **117** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.4.2` (2026-10-21)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 8,272 · **Forks**: 202 · **Open issues**: 191 · **Contributors**: 39
+- **Stars**: 8,273 · **Forks**: 203 · **Open issues**: 191 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 212 · **Open PRs**: 7 · **Closed issues**: 154 · **Open issues**: 37 · **Commits**: 576
+- **Releases**: 14 · **Merged PRs**: 215 · **Open PRs**: 4 · **Closed issues**: 154 · **Open issues**: 37 · **Commits**: 582
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 5 | 6 | 1 | 4 | 14 |
-| last60d | 2026-10-03 | 4 | 45 | 7 | 16 | 16 | 116 |
-| 90d | 2026-09-03 | 7 | 53 | 7 | 21 | 19 | 178 |
-| last180d | 2026-06-05 | 8 | 57 | 7 | 30 | 22 | 187 |
-| 360d | 2025-12-07 | 14 | 211 | 7 | 154 | 37 | 558 |
-| last720d | 2024-12-12 | 14 | 211 | 7 | 154 | 37 | 576 |
+| 30d | 2026-11-04 | 0 | 7 | 3 | 1 | 4 | 19 |
+| last60d | 2026-10-05 | 4 | 47 | 4 | 13 | 16 | 122 |
+| 90d | 2026-09-05 | 7 | 56 | 4 | 21 | 19 | 184 |
+| last180d | 2026-06-07 | 8 | 60 | 4 | 30 | 22 | 193 |
+| 360d | 2025-12-09 | 14 | 214 | 4 | 154 | 37 | 564 |
+| last720d | 2024-12-14 | 14 | 214 | 4 | 154 | 37 | 582 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for zerobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:30:46Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:34:45Z._
