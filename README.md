@@ -14,11 +14,11 @@ x install zerobrew
 
 ## Code insight
 
-Total: **35,782** lines of code across **120** files in the top 5 languages.
+Total: **37,139** lines of code across **122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 31,686 | 506 | 3,862 | 103 |
+| Rust | 32,855 | 529 | 3,971 | 105 |
 | Yaml | 1,508 | 0 | 449 | 1 |
 | Sh | 917 | 75 | 145 | 6 |
 | Css | 632 | 1 | 101 | 9 |
@@ -37,22 +37,22 @@ Total: **35,782** lines of code across **120** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 8,316 · **Forks**: 210 · **Open issues**: 203 · **Contributors**: 42
+- **Stars**: 8,317 · **Forks**: 212 · **Open issues**: 203 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 220 · **Open PRs**: 13 · **Closed issues**: 157 · **Open issues**: 46 · **Commits**: 590
+- **Releases**: 14 · **Merged PRs**: 226 · **Open PRs**: 10 · **Closed issues**: 162 · **Open issues**: 41 · **Commits**: 605
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 5 | 9 | 1 | 11 | 8 |
-| last60d | 2026-11-01 | 0 | 13 | 12 | 2 | 15 | 29 |
-| 90d | 2026-10-02 | 4 | 53 | 13 | 18 | 26 | 161 |
-| last180d | 2026-07-04 | 7 | 64 | 13 | 27 | 31 | 199 |
-| 360d | 2026-01-05 | 14 | 219 | 13 | 157 | 46 | 572 |
-| last720d | 2025-01-10 | 14 | 219 | 13 | 157 | 46 | 590 |
+| 30d | 2026-12-02 | 0 | 9 | 9 | 2 | 10 | 18 |
+| last60d | 2026-11-02 | 0 | 19 | 10 | 3 | 14 | 44 |
+| 90d | 2026-10-03 | 4 | 59 | 10 | 23 | 21 | 176 |
+| last180d | 2026-07-05 | 7 | 70 | 10 | 32 | 26 | 214 |
+| 360d | 2026-01-06 | 14 | 225 | 10 | 162 | 41 | 587 |
+| last720d | 2025-01-11 | 14 | 225 | 10 | 162 | 41 | 605 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for zerobrew lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:50Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:21:05Z._
