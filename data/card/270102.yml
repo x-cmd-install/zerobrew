@@ -1,0 +1,151 @@
+about:
+  description: "An up to 10x faster Homebrew client"
+  license: Apache-2.0
+  homepage: 
+  head: 990a9a9
+  archived: false
+  latestVersion: "v0.4.2"
+  latestRelease: "v0.4.2"
+  latestPrerelease: "v0.4.0+dev"
+  collectedAt: 2027-01-02T06:51:58Z
+timeline:
+  created: 2026-01-19
+  lastCommit: 2027-01-01
+  lastVersion: 2026-10-21
+  lastRelease: 2026-10-21
+  lastPrerelease: 2026-10-12
+popularity:
+  star: 8317
+  watcher: 14
+  fork: 212
+  release: 14
+  contributor: 48
+  pullRequest: 335
+  issue: 203
+language:
+  Rust: 1330207
+  Shell: 37401
+  Just: 33615
+  Ruby: 20786
+  CSS: 13102
+  Nunjucks: 5665
+  JavaScript: 3183
+totalBytes: 1443959
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 10
+    openPR: 8
+    closedIssue: 3
+    openIssue: 9
+    commit: 20
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 19
+    openPR: 9
+    closedIssue: 4
+    openIssue: 13
+    commit: 46
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 60
+    openPR: 9
+    closedIssue: 24
+    openIssue: 20
+    commit: 178
+  last180d:
+    since: 2026-07-06
+    release: 7
+    mergedPR: 71
+    openPR: 9
+    closedIssue: 33
+    openIssue: 25
+    commit: 216
+  last360d:
+    since: 2026-01-07
+    release: 14
+    mergedPR: 226
+    openPR: 9
+    closedIssue: 163
+    openIssue: 40
+    commit: 589
+  last720d:
+    since: 2025-01-12
+    release: 14
+    mergedPR: 226
+    openPR: 9
+    closedIssue: 163
+    openIssue: 40
+    commit: 607
+total:
+  release: 14
+  mergedPR: 227
+  openPR: 9
+  closedIssue: 163
+  openIssue: 40
+  commit: 607
+---
+path: /home/runner/.x-repo/github.com/zerobrewhq/zerobrew
+collectedAt: 2027-01-02T06:51:59Z
+loc:
+  Rust:
+    code: 32875
+    comments: 532
+    blanks: 3974
+    files: 105
+  Yaml:
+    code: 1508
+    comments: 0
+    blanks: 449
+    files: 1
+  Sh:
+    code: 917
+    comments: 75
+    blanks: 145
+    files: 6
+  Css:
+    code: 632
+    comments: 1
+    blanks: 101
+    files: 9
+  Ruby:
+    code: 626
+    comments: 24
+    blanks: 107
+    files: 1
+  Svg:
+    code: 196
+    comments: 0
+    blanks: 4
+    files: 5
+  Json:
+    code: 171
+    comments: 0
+    blanks: 0
+    files: 13
+  Toml:
+    code: 138
+    comments: 4
+    blanks: 17
+    files: 5
+  JavaScript:
+    code: 96
+    comments: 1
+    blanks: 21
+    files: 2
+  Markdown:
+    code: 0
+    comments: 1596
+    blanks: 312
+    files: 13
+total:
+  code: 37229
+  comments: 3482
+  blanks: 5193
+  files: 160
+---
+
+---
